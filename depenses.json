@@ -1,0 +1,17 @@
+[
+    {
+        "nom": "maison",
+        "montant": 15000.0,
+        "categorie": "home"
+    },
+    {
+        "nom": "costume",
+        "montant": 150.0,
+        "categorie": "vetements"
+    },
+    {
+        "nom": "playstation",
+        "montant": 500.0,
+        "categorie": "console"
+    }
+]
